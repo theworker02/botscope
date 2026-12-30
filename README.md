@@ -9,7 +9,7 @@
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 
 <img src="docs/assets/botscope-logo.svg" alt="BotScope" width="480"/>
@@ -22,7 +22,7 @@ BotScope is an **Internet-wide bot traffic census**: the Global Observatory fede
 [![PyPI](https://img.shields.io/pypi/v/botscope.svg)](https://pypi.org/project/botscope/)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/botscope.svg)](https://pypi.org/project/botscope/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/license-Proprietary%20(source--available)-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](https://github.com/theworker02/botscope)
 [![Qt / PySide6](https://img.shields.io/badge/GUI-PySide6%20Qt-41CD52?logo=qt&logoColor=white)](docs/GUI.md)
 [![Code style: Ruff](https://img.shields.io/badge/code%20style-ruff-D7FF64?logo=ruff)](https://docs.astral.sh/ruff/)
@@ -331,7 +331,7 @@ ruff check src tests scripts
 
 ## License
 
-**Source-available proprietary** Ã¢â‚¬â€ evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ## Acquisition diligence
 
