@@ -2,11 +2,11 @@
 
 ## One paragraph
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02). <img src="docs/assets/botscope-logo.svg" alt="BotScope" width="480"/> **Python-first observability for an Internet-wide census of automated traffic.**
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](../../LICENSE) and [ACQUISITION.md](../../ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02). <img src="docs/assets/botscope-logo.svg" alt="BotScope" width="480"/> **Python-first observability for an Internet-wide census of automated traffic.**
 
 ## Strategic read
 
-BotScope is proprietary Product IP associated with `theworker02/botscope`. Acquisition value is the working materials, documentation, and a clear path to either a commercial license or an asset purchase â€” not an open-source community project.
+The software is available under the [MIT License](../../LICENSE). The acquisition materials describe the assets available for a separate transaction.
 
 ## Maturity (honest)
 
@@ -15,7 +15,7 @@ BotScope is proprietary Product IP associated with `theworker02/botscope`. Acqui
 | Production customers / ARR | Not claimed here â€” verify separately |
 | Filed patents | Not claimed â€” confirm in diligence |
 | Completeness vs README | README + tests are authoritative |
-| License | Proprietary; sale/license required |
+| License | MIT |
 
 ## Buyer next step
 

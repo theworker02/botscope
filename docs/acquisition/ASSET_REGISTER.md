@@ -8,7 +8,7 @@ Classification legend: `OWNED` (asserted original work) · `THIRD_PARTY_PERMISSI
 |-------|----------------|-------|
 | Git repository | OWNED / REQUIRES_LEGAL_REVIEW | Hosted at https://github.com/theworker02/botscope; copyright chain see IP_AUDIT |
 | Original source / docs authored for this project | OWNED / REQUIRES_LEGAL_REVIEW | Subject to contributor/AI issues |
-| Root LICENSE / NOTICE | OWNED (text) | Current terms proprietary |
+| Root LICENSE / NOTICE | OWNED (text) | Current software terms: MIT |
 | Historical open-source grants already given | PUBLIC/THIRD-PARTY (grants) | Cannot be clawed back by LICENSE change alone |
 | Dependencies | See DEPENDENCY_AUDIT | click, pydantic, rich, platformdirs, packaging; optional PySide6, scapy, numpy/sklearn, duckdb, httpx. No lockfile. No G… |
 | Third-party content | See THIRD_PARTY_NOTICES | Public operator IP range JSON (Google, Bing, OpenAI, etc.) under operator terms; optional Cloudflare Radar API; syntheti… |
